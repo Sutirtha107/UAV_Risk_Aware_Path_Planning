@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.env
+
+# Cache and Output
+cache/
+outputs/
+results/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Executables
+*.exe
